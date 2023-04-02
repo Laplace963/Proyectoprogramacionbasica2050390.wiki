@@ -1,0 +1,1 @@
+Función que nos permite guardar una letra en una variable
