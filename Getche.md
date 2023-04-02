@@ -1,0 +1,1 @@
+Función que nos permite guardar una letra en variable y la muestra en pantalla
