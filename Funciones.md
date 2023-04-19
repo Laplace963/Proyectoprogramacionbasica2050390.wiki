@@ -1,1 +1,1 @@
-Una funciión es un bloque de código que reaiza alguna operación. Una función puede definir opcionalmente parametros de entrada que permite a los llamadores pasar argumentos a la función. Una función también puede devolver un valor como salida.
+Una función es un bloque de código que reaiza alguna operación. Una función puede definir opcionalmente parametros de entrada que permite a los llamadores pasar argumentos a la función. Una función también puede devolver un valor como salida.
